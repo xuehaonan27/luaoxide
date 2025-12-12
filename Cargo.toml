@@ -1,0 +1,10 @@
+[package]
+name = "luaoxide"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+atomic = "0.6"
+colored = "3.0"
+phf = { version = "0.13", features = ["macros"] }
+unicode-width = "0.2"
